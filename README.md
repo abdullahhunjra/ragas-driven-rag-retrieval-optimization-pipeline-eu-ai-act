@@ -52,7 +52,7 @@ The cleaned corpus was saved as structured JSON with metadata such as:
     "source": "EU_Regulations.pdf"
   }
 }
-
+```
 
 ## Intelligent Chunking (Semantic + LLM Hybrid)
 
