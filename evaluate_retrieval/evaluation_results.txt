@@ -1,0 +1,8 @@
+📊 Retrieval Evaluation Summary (semantic relevance):
+Method            P@K        R@K        MRR       nDCG   AvgTime(s)
+Dense           0.467      0.887      0.746      0.887         3.28
+BM25            0.330      0.816      0.619      0.816         3.20
+Hybrid          0.305      0.844      0.755      0.738        26.89
+
+
+

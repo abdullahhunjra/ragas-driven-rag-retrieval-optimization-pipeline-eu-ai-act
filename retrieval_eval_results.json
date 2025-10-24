@@ -1,0 +1,1794 @@
+[
+  {
+    "query": "What is the purpose of this Regulation?",
+    "precision@k": 0.2,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6934264036172708
+  },
+  {
+    "query": "How does this Regulation ensure a high level of protection of public interests?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the scope of this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How does this Regulation support innovation and employment?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Does this Regulation affect existing Union law?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the scope of this Regulation regarding AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How does this Regulation protect personal data?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the key characteristics of AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How does this Regulation define 'biometric data'?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the scope of remote biometric identification systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is considered an 'ancillary feature' in the context of online social network services?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What is the definition of a 'remote biometric identification system'?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.25,
+    "nDCG": 0.4306765580733929
+  },
+  {
+    "query": "What is considered a 'publicly accessible space'?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What is the purpose of AI literacy according to this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Does this Regulation apply to public authorities of a third country and international organisations when acting in the framework of cooperation or international agreements?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What happens if AI systems are used for military, defense, or national security purposes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can AI systems that were specifically developed for scientific research and development still fall within the scope of this Regulation if used for other purposes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the risk-based approach followed by this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Are there any ethical principles for trustworthy AI development?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What kinds of AI-enabled manipulative techniques are prohibited by this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What kind of AI practices are prohibited by this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Under what circumstances can AI systems providing social scoring of natural persons be used?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can AI systems entailing manipulative or exploitative practices lead to significant harm?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the requirements for using real-time remote biometric identification systems in publicly accessible spaces for law enforcement purposes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What kind of authorisation is required for using real-time remote biometric identification systems in publicly accessible spaces for law enforcement purposes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the rules for requesting authorisation for using real-time biometric identification systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What happens if an authorisation is rejected when using real-time biometric identification systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.16666666666666666,
+    "nDCG": 0.35620718710802235
+  },
+  {
+    "query": "Are AI-predicted behaviors based on profiling, personality traits or characteristics allowed in the Union?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can AI systems create or expand facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the requirements for placing high-risk AI systems on the market?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the general rule regarding the application of Union harmonisation legislation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the key factors to consider when classifying an AI system as high-risk?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How are stand-alone AI systems classified as high-risk?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are some examples of specific areas where high-risk AI systems can be found?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are some conditions under which an AI system does not pose a significant risk of harm?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What conditions must an AI system meet to be considered low-risk?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What kind of AI system should be classified as high-risk when used in education?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What is considered a high-risk AI system in the context of critical infrastructure management?",
+    "precision@k": 0.2,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What kind of AI system should be classified as high-risk when used in employment?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What AI system is considered high-risk when evaluating creditworthiness?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How do we ensure compliance with Union harmonisation legislation when developing AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the mandatory requirements for high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How do we ensure that AI systems are free from biases?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the role of transparency in AI development and deployment?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What measures can be taken to ensure bias detection and correction in AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.14285714285714285,
+    "nDCG": 0.3333333333333335
+  },
+  {
+    "query": "How should high-risk AI systems be designed and developed?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the role of transparency in high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.3333333333333333,
+    "nDCG": 0.5
+  },
+  {
+    "query": "How can providers ensure cybersecurity for high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What is the importance of technical robustness in high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the essential cybersecurity requirements for high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Who is responsible for placing on the market or putting into service a high-risk AI system?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How do providers ensure compliance with accessibility requirements for high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What role do distributors and importers play in ensuring compliance with this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How do third parties making accessible tools, services, processes, or AI components contribute to the value chain?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What obligations do third parties have when providing AI components or processes to providers of high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What role do deployers play in ensuring fundamental rights are protected when using high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What safeguards are required for post-remote biometric identification systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What impact assessments are required for deployers of high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What definition is given for general-purpose AI models?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the definition of a general-purpose AI model?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Do general-purpose AI models pose systemic risks?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the role of providers of general-purpose AI models along the AI value chain?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How should providers of general-purpose AI models ensure compliance with Union law on copyright and related rights?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "Can providers of general-purpose AI models use free and open-source licenses to ensure high levels of transparency and openness?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the obligations for providers of general-purpose AI models?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.25,
+    "nDCG": 0.4306765580733929
+  },
+  {
+    "query": "What are considered systemic risks in the context of general-purpose AI models?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "How will general-purpose AI models with systemic risks be identified?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.14285714285714285,
+    "nDCG": 0.3333333333333335
+  },
+  {
+    "query": "What obligations will providers of general-purpose AI models with systemic risks have?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How will codes of practice for providers of general-purpose AI models be developed?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What is the purpose of encouraging and facilitating the drawing up of codes of practice for general-purpose AI models?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How can providers of very large online platforms or very large online search engines demonstrate compliance with this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the role of standardisation in ensuring compliance with this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "How can high-risk AI systems be presumed to comply with the relevant measure provided for under the requirement on data governance?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the conformity assessment procedure for high-risk AI systems involving notified bodies?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of the electronic notification tool developed by the Commission?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "When should a high-risk AI system be considered to be a new AI system requiring a new conformity assessment?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What are the requirements for registering high-risk AI systems in the EU database?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the specific transparency obligations for AI systems intended to interact with natural persons or to generate content?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the requirements for providers of AI systems to embed technical solutions that enable marking in a machine-readable format and detection that the output has been generated or manipulated by an AI system?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What is the purpose of publishing AI-generated content?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How do regulatory sandboxes facilitate innovation in AI?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can providers of high-risk AI systems benefit from specific testing regimes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What safeguards are required for testing AI systems in real-world conditions?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How do Member States support SMEs in developing AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of allocating sufficient resources for projects that pursue accessibility, socio-economic equality, or environmental targets?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "How should SMEs, including start-ups, be supported in implementing this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What is the role of the AI Office in implementing this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How should microenterprises be allowed to fulfill their obligations under this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.16666666666666666,
+    "nDCG": 0.35620718710802235
+  },
+  {
+    "query": "What is the purpose of establishing an advisory forum under this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What criteria should be used to select members of a scientific panel?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What role do Member States play in the application and enforcement of this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the requirements for post-market monitoring systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.16666666666666666,
+    "nDCG": 0.35620718710802235
+  },
+  {
+    "query": "What are the powers of market surveillance authorities?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the responsibilities of the AI Office in relation to joint investigations?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.3333333333333333,
+    "nDCG": 0.5
+  },
+  {
+    "query": "What is the role of the AI Office in supervising general-purpose AI models?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the mechanism for requesting documentation or information from a provider by the scientific panel?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.125,
+    "nDCG": 0.3154648767857289
+  },
+  {
+    "query": "How will compliance with this Regulation be enforced?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What is the right to obtain an explanation for affected persons where a deployer's decision is based on high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What protection will whistleblowers receive for reporting infringements of this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What types of AI systems does this Regulation apply to?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Does this Regulation provide exemptions or restrictions for certain AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "When will this Regulation be applicable?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What are the obligations for providers of high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How often will the Commission evaluate and review this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.3333333333333333,
+    "nDCG": 0.5
+  },
+  {
+    "query": "What entities does this Regulation apply to?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Does this Regulation apply to military or national security purposes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the scope of Union law on protection of personal data and privacy in relation to this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "Can AI systems be used for scientific research and development without complying with this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Does this Regulation apply to areas outside the scope of Union law?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is considered 'biometric data' in this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can AI systems be used for 'biometric identification'?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is meant by 'sensitive operational data' in this context?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How does this Regulation define 'serious incident'?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is 'AI literacy' in this context?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What types of AI practices are prohibited under this regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can AI systems be used for real-time remote biometric identification in publicly accessible spaces?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How is prior authorisation granted for the use of real-time remote biometric identification systems in publicly accessible spaces?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information does the notification to market surveillance authorities and national data protection authorities contain?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "Can Member States introduce more restrictive laws on the use of remote biometric identification systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What kind of reports does the Commission need to publish annually?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "When is an AI system considered high-risk?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What criteria does the Commission consider when assessing whether an AI system poses a risk?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the role of the risk management system in relation to high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "Can a provider choose how to ensure compliance with requirements for high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of risk management measures for high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the criteria for training, validation, and testing data sets?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How should technical documentation be drawn up for high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What kind of information should logging capabilities provide for high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What kind of transparency should be ensured for high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What information must high-risk AI systems provide to deployers?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How must human oversight be ensured for high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What level of accuracy and robustness must high-risk AI systems achieve?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.3333333333333333,
+    "nDCG": 0.5
+  },
+  {
+    "query": "What measures must providers of high-risk AI systems take to ensure compliance with the regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What logs must high-risk AI systems record and for what purposes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of the quality management system for providers of high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information must a provider of high-risk AI systems keep at their disposal?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the obligations of importers of high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the responsibilities of an authorised representative for a provider of high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What actions must a provider of high-risk AI systems take if they become aware of a risk or non-compliance?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What happens if a provider is not fulfilling its obligations under this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the importer's obligations when placing a high-risk AI system on the market?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the duties of a deployer when using a high-risk AI system?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information must an importer provide to a competent authority upon request?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the responsibilities of a distributor when making a high-risk AI system available on the market?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the responsibility of deployers when exercising control over input data?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "When should deployers inform providers or distributors about potential risks with a high-risk AI system?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How long should deployers keep logs generated by high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the obligation of deployers who are employers before putting a high-risk AI system into service?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "When must deployers request authorisation for the use of post-remote biometric identification systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the requirements for a conformity assessment body to be notified by a national authorities?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can a notified body subcontract specific tasks connected with the conformity assessment?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How do notified bodies ensure the confidentiality of information they obtain during their activities?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the presumption of conformity for a conformity assessment body that demonstrates its conformity with harmonised standards?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What happens when a notified body decides to cease its conformity assessment activities?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information does the Commission make publicly available regarding notified bodies?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What procedures apply when a notified body decides to cease its conformity assessment activities?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What happens when a notified body's designation is suspended, restricted, or withdrawn?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "How can a provider of a high-risk AI system confirm another qualified notified body is temporarily assuming its responsibilities?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the criteria for a high-risk AI system to be presumed in conformity with the requirements set out in this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What requirements must high-risk AI systems meet to be placed on the market or put into service in the EU?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How can the Commission ensure that European standardisation organisations provide evidence of their best efforts to fulfil the objectives referred to in Article 24 of Regulation (EU) No 1025/2012?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the conditions under which the Commission may adopt implementing acts establishing common specifications for high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How can high-risk AI systems that have been trained and tested on data reflecting a specific geographical, behavioural, contextual or functional setting demonstrate compliance with certain requirements?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the options for providers of high-risk AI systems when demonstrating compliance with the requirements set out in Section 2?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the maximum validity period for an AI system certificate issued under Annex I?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can a notified body extend the validity of a certificate beyond its initial five-year term?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information must notified bodies provide to other notified bodies?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Under what circumstances can a market surveillance authority authorize the placing on the market or putting into service of high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of the EU declaration of conformity for high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the registration requirements for high-risk AI systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.125,
+    "nDCG": 0.3154648767857289
+  },
+  {
+    "query": "What information must be disclosed by deployers of emotion recognition systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the obligations for providers of general-purpose AI models?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How are general-purpose AI models classified as having systemic risk?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the transparency obligations for providers of AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information must providers of general-purpose AI models keep up-to-date and make available to other parties?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the obligations of providers of general-purpose AI models with systemic risk?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How can providers of general-purpose AI models demonstrate compliance with their obligations?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the responsibilities of an authorised representative for providers of general-purpose AI models?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "When must codes of practice for general-purpose AI models be ready?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the deadline for establishing codes of practice?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can providers of general-purpose AI models be required to adhere to codes of practice?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the objectives of establishing AI regulatory sandboxes?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "Who is responsible for establishing national competent authorities in Member States?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What happens if a provider or prospective provider of an AI system experiences a significant risk to health and safety and fundamental rights during the development and testing of such AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What kind of information should national competent authorities submit to the AI Office and the Board?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.3333333333333333,
+    "nDCG": 0.5
+  },
+  {
+    "query": "What are the common principles that implementing acts shall include for AI regulatory sandboxes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How do national competent authorities ensure access to AI regulatory sandboxes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the conditions for further processing of personal data in AI regulatory sandboxes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can high-risk AI systems be tested in real-world conditions outside AI regulatory sandboxes?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the duration for testing high-risk AI systems in real-world conditions?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the requirement for high-risk AI systems testing in real-world conditions?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How long can the testing in real-world conditions last for high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the requirement for informed consent in testing high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the measures that Member States must undertake for providers and deployers, including SMEs?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the role of the European Artificial Intelligence Board (the 'Board')?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.3333333333333333,
+    "nDCG": 0.5
+  },
+  {
+    "query": "What is the term of office for representatives of Member States on the Board?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.16666666666666666,
+    "nDCG": 0.35620718710802235
+  },
+  {
+    "query": "Who are the permanent members of the advisory forum?",
+    "precision@k": 0.2,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What is the role of the scientific panel of independent experts?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.16666666666666666,
+    "nDCG": 0.35620718710802235
+  },
+  {
+    "query": "How can Member States access the pool of experts by the scientific panel?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What is the purpose of establishing two standing sub-groups on the Board?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the responsibilities of experts on the scientific panel?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How do Member States access the pool of experts?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.16666666666666666,
+    "nDCG": 0.35620718710802235
+  },
+  {
+    "query": "What are the requirements for national competent authorities?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How does the Commission facilitate access to experts?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the requirements for post-market monitoring?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.16666666666666666,
+    "nDCG": 0.35620718710802235
+  },
+  {
+    "query": "What is the deadline for reporting a serious incident involving a high-risk AI system?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Who will receive notifications of serious incidents related to high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can market surveillance authorities request access to source code for high-risk AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What authorities are responsible for market surveillance of high-risk AI systems related to financial institutions?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "How will joint activities and investigations be conducted by market surveillance authorities and the Commission?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What happens when a market surveillance authority identifies a general-purpose AI system that may not comply with the regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can a market surveillance authority request access to information related to a high-risk AI system if it cannot obtain the necessary info through normal means?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What happens when a market surveillance authority identifies a serious incident related to an AI system or has grounds to consider that testing conditions are not met?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can national public authorities request access to documentation created under this regulation to protect fundamental rights?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What happens when a market surveillance authority identifies an AI system that presents a risk to health, safety, or fundamental rights?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the commitments that can make binding and declare no further grounds for action?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How do codes of conduct for AI systems work?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Who is responsible for developing guidelines on the implementation of this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What are the penalties for non-compliance with AI regulations?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How do procedural rights apply to providers of general-purpose AI models?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What factors should be considered when determining administrative fines for AI system providers?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Can administrative fines be imposed on public authorities?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the maximum fine that can be imposed on providers of general-purpose AI models?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "How should the European Data Protection Supervisor proceed before imposing administrative fines on Union institutions, bodies, offices and agencies?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What procedural safeguards should be respected in proceedings for administrative fines?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the regulation that lays down harmonised rules on artificial intelligence?",
+    "precision@k": 0.4,
+    "recall@k": 1.0,
+    "MRR": 0.14285714285714285,
+    "nDCG": 0.4836391238064278
+  },
+  {
+    "query": "How do requirements set out in Chapter III, Section 2 of Regulation (EU) 2024/1689 relate to AI systems?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the deadline for operators of high-risk AI systems to comply with the requirements and obligations of this Regulation?",
+    "precision@k": 0.2,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6934264036172708
+  },
+  {
+    "query": "How often will the Commission assess the need for amendment of the list set out in Annex III and of the list of prohibited AI practices laid down in Article 5?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What is the deadline for providers of general-purpose AI models to comply with the obligations laid down in this Regulation?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 1.0
+  },
+  {
+    "query": "What is the frequency of reporting by the Commission on the review of standardisation deliverables for energy-efficient development of general-purpose AI models?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Which bodies will provide information to the Commission upon its request and without undue delay in carrying out evaluations and reviews?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the objective of the methodology for evaluating risk levels developed by the AI Office?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "When will the Commission carry out an assessment of the enforcement of this Regulation and report on it to the European Parliament, the Council, and the European Economic and Social Committee?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the areas where high-risk AI systems are listed in Annex III of this Regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What types of AI systems are considered high-risk under this regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of AI systems intended for use in education and vocational training?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of AI systems intended for use in law enforcement?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the technical documentation requirements for AI systems under this regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the human oversight measures needed for AI systems under this regulation?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information should be included in the EU declaration of conformity?",
+    "precision@k": 0.5,
+    "recall@k": 1.0,
+    "MRR": 1.0,
+    "nDCG": 0.8315844295094479
+  },
+  {
+    "query": "How does the conformity assessment procedure based on internal control work?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the requirements for a quality management system approved by a notified body?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "How does the conformity assessment procedure based on an assessment of the technical documentation work?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the surveillance procedures for approved quality management systems?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.3333333333333333,
+    "nDCG": 0.5
+  },
+  {
+    "query": "What happens when an AI system does not meet the requirement relating to the data used to train it?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "Who is responsible for assessing any changes made to the AI system that could affect its compliance with requirements or intended purpose?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What information must be provided when registering high-risk AI systems in accordance with Article 49(1)?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What are the purposes of the surveillance carried out by the notified body referred to in Point 3?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information must be provided when registering high-risk AI systems listed in Annex III in relation to testing in real-world conditions in accordance with Article 60?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of Regulation (EU) 2018/1240?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.3333333333333333,
+    "nDCG": 0.5
+  },
+  {
+    "query": "What are the criteria for determining a general-purpose AI model with systemic risk?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What information must be provided by providers of general-purpose AI models with systemic risk?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  },
+  {
+    "query": "What is the purpose of Regulation (EU) 2019/817?",
+    "precision@k": 0.1,
+    "recall@k": 1.0,
+    "MRR": 0.5,
+    "nDCG": 0.6309297535714573
+  },
+  {
+    "query": "What is required for the technical documentation referred to in Article 53(1), point (a)?",
+    "precision@k": 0.0,
+    "recall@k": 0,
+    "MRR": 0,
+    "nDCG": 0.0
+  }
+]
